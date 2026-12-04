@@ -1,6 +1,6 @@
 ## An Efficiency Comparison of Document Preparation Systems Used in Academic Research and Development
 
-This is interesting. I fully agree with this. 
+This is interesting. 
 
 Source:\
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0115069
