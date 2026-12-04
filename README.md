@@ -23,6 +23,9 @@ My thought bowl
 - [Reflections](life/reflections.md)
 - [Values](life/values.md)
 
+### Research
+- [Latex vs. Word](research/Latex%20vs.%20Word.md)
+
 ### Relationships
 - [Lindsay](relationships/Lindsay.md)
 - [People](relationships/people.md)
