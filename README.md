@@ -7,33 +7,33 @@ My thought bowl
 ## Navigation
 
 ### Finance
-- [Principles](finance/principles.md)
+- [Principles](Finance/principles.md)
 
 ### Health
-- [Nutrition](health/nutrition.md)
-- [Sleep](health/sleep.md)
-- [Workout](health/workout.md)
+- [Nutrition](Health/nutrition.md)
+- [Sleep](Health/sleep.md)
+- [Workout](Health/workout.md)
 
 ### Ideas
-- [Random](ideas/random.md)
+- [Random](Ideas/random.md)
 
 ### Life
-- [Goals](life/goals.md)
-- [Habits](life/habits.md)
-- [Reflections](life/reflections.md)
-- [Values](life/values.md)
+- [Goals](Life/goals.md)
+- [Habits](Life/habits.md)
+- [Reflections](Life/reflections.md)
+- [Values](Life/values.md)
 
 ### Research
-- [Latex vs. Word](research/Latex%20vs.%20Word.md)
+- [Latex vs. Word](Research/Latex%20vs.%20Word.md)
 
 ### Relationships
-- [Lindsay](relationships/Lindsay.md)
-- [People](relationships/people.md)
-- [Principles](relationships/principles.md)
+- [Lindsay](Relationships/Lindsay.md)
+- [People](Relationships/people.md)
+- [Principles](Relationships/principles.md)
 
 ### Work
-- [Career Goals](work/career-goals.md)
-- [Lessons](work/lessons.md)
-- [Postdoc](work/postdoc.md)
-- [Skills](work/skills.md)
-- [Wins](work/wins.md)
+- [Career Goals](Work/career-goals.md)
+- [Lessons](Work/lessons.md)
+- [Postdoc](Work/postdoc.md)
+- [Skills](Work/skills.md)
+- [Wins](Work/wins.md)
