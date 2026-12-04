@@ -23,6 +23,9 @@ My thought bowl
 - [Reflections](life/reflections.md)
 - [Values](life/values.md)
 
+### Research
+- [Papers](research/papers.md)
+
 ### Relationships
 - [Lindsay](relationships/Lindsay.md)
 - [People](relationships/people.md)
