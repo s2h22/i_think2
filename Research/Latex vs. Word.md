@@ -14,4 +14,4 @@ LaTeX users did say they enjoyed their software more.\
 The authors conclude that even experienced LaTeX users can lose productivity compared with other document preparation tools.
 
 TL;DR:\
-**Word users were more productive than LaTeX users, even experts.**
+Word users were more productive than LaTeX users, even experts.
