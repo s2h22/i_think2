@@ -16,6 +16,7 @@ My thought bowl
 
 ### Ideas
 - [Random](Ideas/random.md)
+- [Why I Love Kanye](Ideas/Why%20I%20love%20Kanye.md)
 
 ### Life
 - [Goals](Life/goals.md)
