@@ -1,3 +1,3 @@
-## What Resnet teaches me for work
+## What Resnet teaches me
 
 > Revise from what you have, don't create from scratch.

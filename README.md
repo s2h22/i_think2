@@ -16,7 +16,6 @@ My thought bowl
 
 ### Ideas
 - [Random](Ideas/random.md)
-- [Why I Love Kanye](Ideas/Why%20I%20love%20Kanye.md)
 
 ### Life
 - [Goals](Life/goals.md)
@@ -27,6 +26,7 @@ My thought bowl
 ### Research
 - [Latex vs. Word](Research/Latex%20vs.%20Word.md)
 - [What Resnet teaches me](Research/What%20Resnet%20teaches%20me.md)
+- [Why I Love Kanye](Research/Why%20I%20love%20Kanye.md)
 
 ### Relationships
 - [Lindsay](Relationships/Lindsay.md)
